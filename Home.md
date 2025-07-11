@@ -14,8 +14,8 @@ This initial release lays the foundation for a unified compliance workflow platf
 
 ## Using LicenseDb-UI
 
-* [User Documentation] (https://github.com/fossology/LicenseDb-UI/wiki/User-Documentation)
+* [User Documentation](https://github.com/fossology/LicenseDb-UI/wiki/User-Documentation)
 
 ## Get Started with Development
 
-* [Developer Documentation] (https://github.com/fossology/LicenseDb-UI/wiki/Developer-Documentation)
+* [Developer Documentation](https://github.com/fossology/LicenseDb-UI/wiki/Developer-Documentation)
